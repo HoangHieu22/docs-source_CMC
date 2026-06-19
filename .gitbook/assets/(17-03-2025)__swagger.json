@@ -1,0 +1,3537 @@
+{
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "schemes": [
+    "http",
+    "https"
+  ],
+  "swagger": "2.0",
+  "info": {
+    "title": "API Document",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/shop.Zalo/AssignedFollower": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "AssignedFollower",
+        "operationId": "shop.Zalo-AssignedFollower",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkAssignedFollowerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/AuthorizeOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "AuthorizeOA",
+        "operationId": "shop.Zalo-AuthorizeOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkAuthorizeOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkAuthorizeOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/CancelCampaign": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "CancelCampaign",
+        "operationId": "shop.Zalo-CancelCampaign",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkCancelCampaignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOACampaign"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/CheckConsent": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "CheckConsent",
+        "operationId": "shop.Zalo-CheckConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkCheckConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkCheckConsentResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ConnectOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ConnectOA",
+        "operationId": "shop.Zalo-ConnectOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkConnectOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlShopOA"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/CreateCampaignFromImports": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "CreateCampaignFromImports",
+        "operationId": "shop.Zalo-CreateCampaignFromImports",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkCreateCampaignFromImportsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkCreateCampaignFromImportsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/CreateRequestConsentFromImport": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "CreateRequestConsentFromImport",
+        "operationId": "shop.Zalo-CreateRequestConsentFromImport",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkCreateRequestConsentFromImport"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkGetResponseImportConsent"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/CreateTemplate": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "CreateTemplate",
+        "operationId": "shop.Zalo-CreateTemplate",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkCreateTemplateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOATemplate"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/DisableShopOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "DisableShopOA",
+        "operationId": "shop.Zalo-DisableShopOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkUpdateShopOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/EnableShopOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "EnableShopOA",
+        "operationId": "shop.Zalo-EnableShopOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkUpdateShopOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ExportCampaign": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ExportCampaign",
+        "operationId": "shop.Zalo-ExportCampaign",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/paRequestExportCampaignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/paRequestExportResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ExportZCC": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ExportZCC",
+        "operationId": "shop.Zalo-ExportZCC",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/paRequestExportZCCRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/paRequestExportResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ExportZNS": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ExportZNS",
+        "operationId": "shop.Zalo-ExportZNS",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/paRequestExportZNSRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/paRequestExportResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetCampaign": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetCampaign",
+        "operationId": "shop.Zalo-GetCampaign",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetCampaignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOACampaign"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetJourney": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetJourney",
+        "operationId": "shop.Zalo-GetJourney",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetJourneyRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAJourney"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetMessage": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetMessage",
+        "operationId": "shop.Zalo-GetMessage",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetMessageRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAMessage"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetOAQuota": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetOAQuota",
+        "operationId": "shop.Zalo-GetOAQuota",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetOAQuotaRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkGetOAQuotaResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetTagsOfOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetTagsOfOA",
+        "operationId": "shop.Zalo-GetTagsOfOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetTagsOfOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkGetTagsOfOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetTemplate": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetTemplate",
+        "operationId": "shop.Zalo-GetTemplate",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetTemplateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOATemplate"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetTotalFollowers": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetTotalFollowers",
+        "operationId": "shop.Zalo-GetTotalFollowers",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetTotalFollowersRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkGetTotalFollowersResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/GetUserQuota": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "GetUserQuota",
+        "operationId": "shop.Zalo-GetUserQuota",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkGetUserQuotaRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkGetUserQuotaResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListCampaigns": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListCampaigns",
+        "operationId": "shop.Zalo-ListCampaigns",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListCampaignsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListCampaignsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListFollowers": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListFollowers",
+        "operationId": "shop.Zalo-ListFollowers",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListFollowersRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListFollowersResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListJourneys": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListJourneys",
+        "operationId": "shop.Zalo-ListJourneys",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListJourneysRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListJourneysResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListMessages": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListMessages",
+        "operationId": "shop.Zalo-ListMessages",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListMessagesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListMessagesResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListRequestConsent": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListRequestConsent",
+        "operationId": "shop.Zalo-ListRequestConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListRequestConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListRequestConsentResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListShopOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListShopOA",
+        "operationId": "shop.Zalo-ListShopOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListShopOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListShopOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/ListTemplates": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "ListTemplates",
+        "operationId": "shop.Zalo-ListTemplates",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkListTemplatesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkListTemplatesResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/RefreshToken": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "RefreshToken",
+        "operationId": "shop.Zalo-RefreshToken",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkRefreshTokenRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkAuthorizeOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/RemoveTagFromFollower": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "RemoveTagFromFollower",
+        "operationId": "shop.Zalo-RemoveTagFromFollower",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkTagfollowerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAFollower"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/RemoveTagOfOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "RemoveTagOfOA",
+        "operationId": "shop.Zalo-RemoveTagOfOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkRemoveTagOfOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/RequestConsent": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "RequestConsent",
+        "operationId": "shop.Zalo-RequestConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkRequestConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAConsent"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/RequestUserInfo": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "RequestUserInfo",
+        "operationId": "shop.Zalo-RequestUserInfo",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkRequestUserInfoRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/SendZNS": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "SendZNS",
+        "operationId": "shop.Zalo-SendZNS",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkSendZNSRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAMessage"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/SendZNSFailoverSMS": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "SendZNSFailoverSMS",
+        "operationId": "shop.Zalo-SendZNSFailoverSMS",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkSendZNSFailoverSMSRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAMessage"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/SummarizeCampaign": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "SummarizeCampaign",
+        "operationId": "shop.Zalo-SummarizeCampaign",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeCampaignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeCampaignResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/SummarizeZCC": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "SummarizeZCC",
+        "operationId": "shop.Zalo-SummarizeZCC",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeZCCRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeZCCResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/SummarizeZNS": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "SummarizeZNS",
+        "operationId": "shop.Zalo-SummarizeZNS",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeZNSRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkSummarizeZNSResponse"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/TagFollower": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "TagFollower",
+        "operationId": "shop.Zalo-TagFollower",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkTagfollowerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAFollower"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/UpdateCampaign": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "UpdateCampaign",
+        "operationId": "shop.Zalo-UpdateCampaign",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkUpdateCampaignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOACampaign"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/UpdateFollower": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "UpdateFollower",
+        "operationId": "shop.Zalo-UpdateFollower",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkUpdateFollowerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlOAFollower"
+            }
+          }
+        }
+      }
+    },
+    "/api/shop.Zalo/UpdateShopOA": {
+      "post": {
+        "tags": [
+          "Zalo"
+        ],
+        "summary": "UpdateShopOA",
+        "operationId": "shop.Zalo-UpdateShopOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mkUpdateShopOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mkZlShopOA"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "blStatus": {
+      "type": "string",
+      "enum": [
+        "Z",
+        "P",
+        "N"
+      ]
+    },
+    "bmStatus": {
+      "type": "string",
+      "enum": [
+        "Z",
+        "P",
+        "S",
+        "N"
+      ]
+    },
+    "bnStatus": {
+      "type": "string",
+      "enum": [
+        "Z",
+        "P",
+        "S",
+        "N",
+        "NS"
+      ]
+    },
+    "dqCallType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "audio",
+        "video",
+        "audio_and_video"
+      ]
+    },
+    "eeDeliveryStatus": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "received",
+        "seen"
+      ]
+    },
+    "ekModeType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "development"
+      ]
+    },
+    "geOAQuality": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "UNDEFINED",
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    },
+    "gqFollowState": {
+      "type": "string",
+      "enum": [
+        "follow",
+        "unfollow"
+      ]
+    },
+    "ktCursorPageInfo": {
+      "type": "object",
+      "properties": {
+        "after": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "next": {
+          "type": "string"
+        },
+        "prev": {
+          "type": "string"
+        },
+        "sort": {
+          "type": "string"
+        }
+      }
+    },
+    "ktCursorPaging": {
+      "type": "object",
+      "properties": {
+        "after": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "sort": {
+          "type": "string"
+        }
+      }
+    },
+    "ktError": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "msg": {
+          "type": "string"
+        }
+      }
+    },
+    "ktUpdatedResponse": {
+      "type": "object",
+      "properties": {
+        "updated": {
+          "type": "integer"
+        }
+      }
+    },
+    "ljConnectionMethod": {
+      "description": "Deprecated values: \"topship\"\\n",
+      "type": "string",
+      "enum": [
+        "unknown",
+        "builtin",
+        "direct"
+      ]
+    },
+    "lkTemplateType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "text",
+        "otp",
+        "table",
+        "rating"
+      ]
+    },
+    "mkAssignedFollowerRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkAuthorizeOARequest": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "app_secret": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkAuthorizeOAResponse": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkAvatar": {
+      "type": "object",
+      "properties": {
+        "120": {
+          "type": "string"
+        },
+        "240": {
+          "type": "string"
+        }
+      }
+    },
+    "mkCancelCampaignRequest": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkCheckConsentRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mkCheckConsentResponse": {
+      "type": "object",
+      "properties": {
+        "error": {
+          "type": "integer"
+        },
+        "expired_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "message": {
+          "type": "string"
+        }
+      }
+    },
+    "mkConnectOARequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "state": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkCreateCampaignFromImportsRequest": {
+      "type": "object",
+      "properties": {
+        "campaign_name": {
+          "type": "string"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkTemplateItem"
+          }
+        },
+        "is_scheduled": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "scheduled_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "template_id": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkCreateCampaignFromImportsResponse": {
+      "type": "object",
+      "properties": {
+        "errors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ktError"
+          }
+        },
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAMessage"
+          }
+        }
+      }
+    },
+    "mkCreateRequestConsentFromImport": {
+      "type": "object",
+      "properties": {
+        "consents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkRequestConsentRequest"
+          }
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkCreateTemplateRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "type": {
+          "$ref": "#/definitions/lkTemplateType"
+        }
+      }
+    },
+    "mkFilterListCampaigns": {
+      "type": "object",
+      "properties": {
+        "campaign_name": {
+          "type": "string"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_scheduled": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkFilterListJourneys": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        }
+      }
+    },
+    "mkFilterListMessages": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "is_development": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "msg_type": {
+          "$ref": "#/definitions/nqMessageType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "time_type": {
+          "$ref": "#/definitions/otTimeFilter"
+        },
+        "tracking_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkFilterListShopOA": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "name": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkFilterListTemplates": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "template_name": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/lkTemplateType"
+        }
+      }
+    },
+    "mkGetCampaignRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetJourneyRequest": {
+      "type": "object",
+      "properties": {
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetMessageRequest": {
+      "type": "object",
+      "properties": {
+        "msg_id": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetOAQuotaRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetOAQuotaResponse": {
+      "type": "object",
+      "properties": {
+        "remain": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkGetResponseImportConsent": {
+      "type": "object",
+      "properties": {
+        "req_consent": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAConsent"
+          }
+        },
+        "row_index": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkReqConsentError"
+          }
+        }
+      }
+    },
+    "mkGetTagsOfOARequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetTagsOfOAResponse": {
+      "type": "object",
+      "properties": {
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mkGetTemplateRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkGetTotalFollowersRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetTotalFollowersResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkGetUserQuotaRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkGetUserQuotaResponse": {
+      "type": "object",
+      "properties": {
+        "cs_reply_remain": {
+          "type": "integer"
+        },
+        "cs_reply_total": {
+          "type": "integer"
+        },
+        "last_interaction": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "promotion_daily_remain": {
+          "type": "integer"
+        },
+        "promotion_daily_total": {
+          "type": "integer"
+        },
+        "promotion_monthly_remain": {
+          "type": "integer"
+        },
+        "promotion_monthly_total": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkLastConversation": {
+      "type": "object",
+      "properties": {
+        "attachments": {
+          "$ref": "#/definitions/mkZlMessageAttachment"
+        },
+        "direction": {
+          "$ref": "#/definitions/nzMessageDirection"
+        },
+        "message": {
+          "type": "string"
+        },
+        "sent_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "$ref": "#/definitions/vqUIDType"
+        }
+      }
+    },
+    "mkListCampaignsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkFilterListCampaigns"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListCampaignsResponse": {
+      "type": "object",
+      "properties": {
+        "campaigns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOACampaign"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListFollowersFilter": {
+      "type": "object",
+      "properties": {
+        "assigned_user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "gender": {
+          "$ref": "#/definitions/pwGender"
+        },
+        "has_conversation": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "state": {
+          "$ref": "#/definitions/gqFollowState"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        }
+      }
+    },
+    "mkListFollowersRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkListFollowersFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListFollowersResponse": {
+      "type": "object",
+      "properties": {
+        "followers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAFollower"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListJourneysRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkFilterListJourneys"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListJourneysResponse": {
+      "type": "object",
+      "properties": {
+        "journeys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAJourney"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListMessagesRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkFilterListMessages"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListMessagesResponse": {
+      "type": "object",
+      "properties": {
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAMessage"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListRequestConsentFilter": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        },
+        "reply_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkListRequestConsentRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkListRequestConsentFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListRequestConsentResponse": {
+      "type": "object",
+      "properties": {
+        "consents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOAConsent"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListShopOARequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkFilterListShopOA"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListShopOAResponse": {
+      "type": "object",
+      "properties": {
+        "accounts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlShopOA"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mkListTemplatesRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mkFilterListTemplates"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mkListTemplatesResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "templates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlOATemplate"
+          }
+        }
+      }
+    },
+    "mkRefreshTokenRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkRemoveTagOfOARequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "tag_name": {
+          "type": "string"
+        }
+      }
+    },
+    "mkReqConsentError": {
+      "type": "object",
+      "properties": {
+        "idx": {
+          "type": "integer"
+        },
+        "msg": {
+          "type": "string"
+        }
+      }
+    },
+    "mkRequestConsentRequest": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        }
+      }
+    },
+    "mkRequestUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkSendZNSFailoverSMSRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "sms": {
+          "$ref": "#/definitions/mkSms"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      }
+    },
+    "mkSendZNSRequest": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "$ref": "#/definitions/ekModeType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      }
+    },
+    "mkSharedInfo": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "district": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mkSms": {
+      "type": "object",
+      "properties": {
+        "brandname": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        }
+      }
+    },
+    "mkSummarizeCampaignRequest": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string"
+        },
+        "date_to": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkSummarizeCampaignResponse": {
+      "type": "object",
+      "properties": {
+        "tables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryTable"
+          }
+        }
+      }
+    },
+    "mkSummarizeZCCRequest": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string"
+        },
+        "date_to": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkSummarizeZCCResponse": {
+      "type": "object",
+      "properties": {
+        "tables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryTable"
+          }
+        }
+      }
+    },
+    "mkSummarizeZNSRequest": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string"
+        },
+        "date_to": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "type": {
+          "$ref": "#/definitions/nqMessageType"
+        }
+      }
+    },
+    "mkSummarizeZNSResponse": {
+      "type": "object",
+      "properties": {
+        "tables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryTable"
+          }
+        }
+      }
+    },
+    "mkTagfollowerRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "tag_name": {
+          "type": "string"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkTagsAndNotesInfo": {
+      "type": "object",
+      "properties": {
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tag_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mkTemplateItem": {
+      "type": "object",
+      "properties": {
+        "phone": {
+          "type": "string"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mkTemplateParam": {
+      "type": "object",
+      "properties": {
+        "accept_null": {
+          "type": "boolean"
+        },
+        "max_length": {
+          "type": "integer"
+        },
+        "min_length": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "require": {
+          "type": "boolean"
+        },
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "mkUpdateCampaignRequest": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "campaign_name": {
+          "type": "string"
+        },
+        "is_scheduled": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "scheduled_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "template_id": {
+          "type": "integer"
+        }
+      }
+    },
+    "mkUpdateFollowerRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkUpdateShopOARequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "webhook_url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlAudioAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlBusinessCardAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "thumbnail": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlFileAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "checksum": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "size": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlGifAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "thumbnail": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlImageAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "thumbnail": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlLinkAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "thumbnail": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlLocationAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "latitude": {
+          "type": "string"
+        },
+        "longitude": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlMessageAttachment": {
+      "type": "object",
+      "properties": {
+        "audio": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlAudioAttachmentPayload"
+          }
+        },
+        "business_card": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlBusinessCardAttachmentPayload"
+          }
+        },
+        "file": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlFileAttachmentPayload"
+          }
+        },
+        "gif": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlGifAttachmentPayload"
+          }
+        },
+        "image": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlImageAttachmentPayload"
+          }
+        },
+        "link": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlLinkAttachmentPayload"
+          }
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlLocationAttachmentPayload"
+          }
+        },
+        "sticker": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlStickerAttachmentPayload"
+          }
+        },
+        "video": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkZlVideoAttachmentPayload"
+          }
+        }
+      }
+    },
+    "mkZlOACampaign": {
+      "type": "object",
+      "properties": {
+        "campaign_name": {
+          "type": "string"
+        },
+        "charged": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivered": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_scheduled": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "recorded": {
+          "type": "integer"
+        },
+        "scheduled_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sent": {
+          "type": "integer"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkZlOAConsent": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "delivery_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        },
+        "reply_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkZlOAFollower": {
+      "type": "object",
+      "properties": {
+        "assigned_user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "avatar": {
+          "type": "string"
+        },
+        "avatars": {
+          "$ref": "#/definitions/mkAvatar"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "gender": {
+          "$ref": "#/definitions/pwGender"
+        },
+        "has_conversation": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "last_conversation": {
+          "$ref": "#/definitions/mkLastConversation"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "shared_info": {
+          "$ref": "#/definitions/mkSharedInfo"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "state": {
+          "$ref": "#/definitions/gqFollowState"
+        },
+        "tags_and_notes_info": {
+          "$ref": "#/definitions/mkTagsAndNotesInfo"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id_by_app": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkZlOAJourney": {
+      "type": "object",
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "journey_token": {
+          "type": "string"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "zl_charged_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "zl_created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "zl_expired_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "zl_timeout_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mkZlOAMessage": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "delivery_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "fee_main": {
+          "type": "integer"
+        },
+        "fee_token": {
+          "type": "integer"
+        },
+        "feedback": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "is_development": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "rate": {
+          "type": "integer"
+        },
+        "request_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sent_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "submit_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "timeout": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/nqMessageType"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mkZlOATemplate": {
+      "type": "object",
+      "properties": {
+        "apply_template_quota": {
+          "type": "boolean"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_journey": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "preview_url": {
+          "type": "string"
+        },
+        "price": {
+          "type": "integer"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_daily_quota": {
+          "type": "integer"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "template_name": {
+          "type": "string"
+        },
+        "template_params": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mkTemplateParam"
+          }
+        },
+        "template_quality": {
+          "$ref": "#/definitions/ukTemplateQuality"
+        },
+        "template_remaining_quota": {
+          "type": "integer"
+        },
+        "template_status": {
+          "$ref": "#/definitions/ueTemplateStatus"
+        },
+        "template_tag": {
+          "$ref": "#/definitions/usTemplateTag"
+        },
+        "timeout": {
+          "type": "integer"
+        },
+        "token_type": {
+          "$ref": "#/definitions/uqTokenType"
+        },
+        "type": {
+          "$ref": "#/definitions/lkTemplateType"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mkZlShopOA": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "avatar": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "connection_method": {
+          "$ref": "#/definitions/ljConnectionMethod"
+        },
+        "cover": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "current_quality": {
+          "$ref": "#/definitions/geOAQuality"
+        },
+        "daily_quota": {
+          "type": "integer"
+        },
+        "daily_quota_promotion": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "estimated_next_month_promotion_quota": {
+          "type": "integer"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_verified": {
+          "type": "boolean"
+        },
+        "last_week_quality": {
+          "$ref": "#/definitions/geOAQuality"
+        },
+        "monthly_promotion_quota": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "onwer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "remaining_monthly_promotion_quota": {
+          "type": "integer"
+        },
+        "remaining_quota": {
+          "type": "integer"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "webhook_url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlStickerAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mkZlVideoAttachmentPayload": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "thumbnail": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "nqMessageType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "template",
+        "journey",
+        "uid"
+      ]
+    },
+    "nzMessageDirection": {
+      "type": "string",
+      "enum": [
+        "in",
+        "out"
+      ]
+    },
+    "otTimeFilter": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "request_time",
+        "updated_time",
+        "submit_time"
+      ]
+    },
+    "paFilterCampaign": {
+      "type": "object",
+      "properties": {
+        "campaign_name": {
+          "type": "string"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_scheduled": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "paFilterZCC": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        },
+        "reply_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "paFilterZNS": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "msg_type": {
+          "$ref": "#/definitions/nqMessageType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "paRequestExportCampaignRequest": {
+      "type": "object",
+      "properties": {
+        "delimiter": {
+          "type": "string"
+        },
+        "excel_compatible_mode": {
+          "type": "boolean"
+        },
+        "filter": {
+          "$ref": "#/definitions/paFilterCampaign"
+        }
+      }
+    },
+    "paRequestExportResponse": {
+      "type": "object",
+      "properties": {
+        "export_type": {
+          "type": "string"
+        },
+        "filename": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        }
+      }
+    },
+    "paRequestExportZCCRequest": {
+      "type": "object",
+      "properties": {
+        "delimiter": {
+          "type": "string"
+        },
+        "excel_compatible_mode": {
+          "type": "boolean"
+        },
+        "filter": {
+          "$ref": "#/definitions/paFilterZCC"
+        }
+      }
+    },
+    "paRequestExportZNSRequest": {
+      "type": "object",
+      "properties": {
+        "delimiter": {
+          "type": "string"
+        },
+        "excel_compatible_mode": {
+          "type": "boolean"
+        },
+        "filter": {
+          "$ref": "#/definitions/paFilterZNS"
+        }
+      }
+    },
+    "paSummaryColRow": {
+      "type": "object",
+      "properties": {
+        "indent": {
+          "type": "integer"
+        },
+        "label": {
+          "type": "string"
+        },
+        "spec": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        }
+      }
+    },
+    "paSummaryItem": {
+      "type": "object",
+      "properties": {
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "label": {
+          "type": "string"
+        },
+        "spec": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "paSummaryTable": {
+      "type": "object",
+      "properties": {
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryColRow"
+          }
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryItem"
+          }
+        },
+        "label": {
+          "type": "string"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/paSummaryColRow"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "pwGender": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "male",
+        "female",
+        "other"
+      ]
+    },
+    "sqReasonCode": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "product_service_consulting",
+        "order_appointment_confirmation",
+        "delivery_notification",
+        "flight_announcement",
+        "update_order"
+      ]
+    },
+    "ueTemplateStatus": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "PENDING_REVIEW",
+        "DISABLE",
+        "ENABLE",
+        "REJECT"
+      ]
+    },
+    "ukTemplateQuality": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "UNDEFINED",
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    },
+    "uqTokenType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "token_logistics_7",
+        "token_logistics_30",
+        "token_coach_bus_7",
+        "token_coach_bus_30"
+      ]
+    },
+    "usTemplateTag": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "OTP",
+        "IN_TRANSACTION",
+        "POST_TRANSACTION",
+        "ACCOUNT_UPDATE",
+        "GENERAL_UPDATE",
+        "FOLLOW_UP"
+      ]
+    },
+    "vqUIDType": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "text",
+        "audio",
+        "video",
+        "photo",
+        "GIF",
+        "link",
+        "file",
+        "sticker",
+        "location",
+        "business_card"
+      ]
+    }
+  },
+  "tags": [
+    {
+      "name": "Zalo"
+    }
+  ]
+}

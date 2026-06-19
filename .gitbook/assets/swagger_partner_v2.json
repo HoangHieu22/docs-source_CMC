@@ -1,0 +1,7162 @@
+{
+  "consumes": ["application/json"],
+  "produces": ["application/json"],
+  "schemes": ["http", "https"],
+  "swagger": "2.0",
+  "info": {
+    "title": "API Document",
+    "version": "v1"
+  },
+  "paths": {
+    "/v1/partner.Customer/CreateCustomer": {
+      "post": {
+        "tags": ["Customer"],
+        "summary": "CreateCustomer",
+        "operationId": "partner.Customer-CreateCustomer",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomer"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Customer/DeleteCustomer": {
+      "post": {
+        "tags": ["Customer"],
+        "summary": "DeleteCustomer",
+        "operationId": "partner.Customer-DeleteCustomer",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrDeleteCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Customer/GetCustomer": {
+      "post": {
+        "tags": ["Customer"],
+        "summary": "GetCustomer",
+        "operationId": "partner.Customer-GetCustomer",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomer"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Customer/ListCustomers": {
+      "post": {
+        "tags": ["Customer"],
+        "summary": "ListCustomers",
+        "operationId": "partner.Customer-ListCustomers",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCustomersRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomersResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Customer/UpdateCustomer": {
+      "post": {
+        "tags": ["Customer"],
+        "summary": "UpdateCustomer",
+        "operationId": "partner.Customer-UpdateCustomer",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomer"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerAddress/CreateAddress": {
+      "post": {
+        "tags": ["CustomerAddress"],
+        "summary": "CreateAddress",
+        "operationId": "partner.CustomerAddress-CreateAddress",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateCustomerAddressRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerAddress"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerAddress/DeleteAddress": {
+      "post": {
+        "tags": ["CustomerAddress"],
+        "summary": "DeleteAddress",
+        "operationId": "partner.CustomerAddress-DeleteAddress",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerAddress/GetAddress": {
+      "post": {
+        "tags": ["CustomerAddress"],
+        "summary": "GetAddress",
+        "operationId": "partner.CustomerAddress-GetAddress",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrOrderIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerAddress"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerAddress/ListAddresses": {
+      "post": {
+        "tags": ["CustomerAddress"],
+        "summary": "ListAddresses",
+        "operationId": "partner.CustomerAddress-ListAddresses",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCustomerAddressesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerAddressesResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerAddress/UpdateAddress": {
+      "post": {
+        "tags": ["CustomerAddress"],
+        "summary": "UpdateAddress",
+        "operationId": "partner.CustomerAddress-UpdateAddress",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateCustomerAddressRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerAddress"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroup/CreateGroup": {
+      "post": {
+        "tags": ["CustomerGroup"],
+        "summary": "CreateGroup",
+        "operationId": "partner.CustomerGroup-CreateGroup",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateCustomerGroupRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerGroup"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroup/DeleteGroup": {
+      "post": {
+        "tags": ["CustomerGroup"],
+        "summary": "DeleteGroup",
+        "operationId": "partner.CustomerGroup-DeleteGroup",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroup/GetGroup": {
+      "post": {
+        "tags": ["CustomerGroup"],
+        "summary": "GetGroup",
+        "operationId": "partner.CustomerGroup-GetGroup",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerGroup"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroup/ListGroups": {
+      "post": {
+        "tags": ["CustomerGroup"],
+        "summary": "ListGroups",
+        "operationId": "partner.CustomerGroup-ListGroups",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCustomerGroupsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerGroupsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroup/UpdateGroup": {
+      "post": {
+        "tags": ["CustomerGroup"],
+        "summary": "UpdateGroup",
+        "operationId": "partner.CustomerGroup-UpdateGroup",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateCustomerGroupRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerGroup"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroupRelationship/CreateRelationship": {
+      "post": {
+        "tags": ["CustomerGroupRelationship"],
+        "summary": "CreateRelationship",
+        "operationId": "partner.CustomerGroupRelationship-CreateRelationship",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrAddCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroupRelationship/DeleteRelationship": {
+      "post": {
+        "tags": ["CustomerGroupRelationship"],
+        "summary": "DeleteRelationship",
+        "operationId": "partner.CustomerGroupRelationship-DeleteRelationship",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrRemoveCustomerRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.CustomerGroupRelationship/ListRelationships": {
+      "post": {
+        "tags": ["CustomerGroupRelationship"],
+        "summary": "ListRelationships",
+        "operationId": "partner.CustomerGroupRelationship-ListRelationships",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCustomerGroupRelationshipsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCustomerGroupRelationshipsResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/AssignUserToExtension": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "AssignUserToExtension",
+        "operationId": "partner.CMCtelecom-AssignUserToExtension",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrAssignUserToExtensionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/CreateExtension": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "CreateExtension",
+        "operationId": "partner.CMCtelecom-CreateExtension",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateExtensionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrExtension"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/CreateTenant": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "CreateTenant",
+        "operationId": "partner.CMCtelecom-CreateTenant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrTenant"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/GetDriverConfig": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "GetDriverConfig",
+        "operationId": "partner.CMCtelecom-GetDriverConfig",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrGetDriverConfigResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/GetExtensionInfo": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "GetExtensionInfo",
+        "operationId": "partner.CMCtelecom-GetExtensionInfo",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetExtensionInfoRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrExtensionInfo"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/GetExtensions": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "GetExtensions",
+        "operationId": "partner.CMCtelecom-GetExtensions",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetExtensionsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrGetExtensionsResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/GetHotlines": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "GetHotlines",
+        "operationId": "partner.CMCtelecom-GetHotlines",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetHotLinesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrGetHotLinesResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/GetTenant": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "GetTenant",
+        "operationId": "partner.CMCtelecom-GetTenant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrTenant"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/ListCallLogs": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "ListCallLogs",
+        "operationId": "partner.CMCtelecom-ListCallLogs",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCallLogsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCallLogsResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/RemoveUserOfExtension": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "RemoveUserOfExtension",
+        "operationId": "partner.CMCtelecom-RemoveUserOfExtension",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrRemoveUserOfExtensionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.CMCtelecom/UpdateHotlineForExtension": {
+      "post": {
+        "tags": ["CMCtelecom"],
+        "summary": "UpdateHotlineForExtension",
+        "operationId": "partner.CMCtelecom-UpdateHotlineForExtension",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateHotlineForExtensionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktUpdatedResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Fulfillment/CancelFulfillment": {
+      "post": {
+        "tags": ["Fulfillment"],
+        "summary": "CancelFulfillment",
+        "operationId": "partner.Fulfillment-CancelFulfillment",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCancelFulfillmentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Fulfillment/CreateFulfillment": {
+      "post": {
+        "tags": ["Fulfillment"],
+        "summary": "CreateFulfillment",
+        "operationId": "partner.Fulfillment-CreateFulfillment",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateFulfillmentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrFulfillment"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Fulfillment/GetFulfillment": {
+      "post": {
+        "tags": ["Fulfillment"],
+        "summary": "GetFulfillment",
+        "operationId": "partner.Fulfillment-GetFulfillment",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrFulfillmentIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrFulfillment"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Fulfillment/ListFulfillments": {
+      "post": {
+        "tags": ["Fulfillment"],
+        "summary": "ListFulfillments",
+        "operationId": "partner.Fulfillment-ListFulfillments",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListFulfillmentsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrFulfillmentsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.History/GetChanges": {
+      "post": {
+        "description": "This API provides an example for webhook request content. It's not a real API.\n",
+        "tags": ["History"],
+        "summary": "GetChanges",
+        "operationId": "partner.History-GetChanges",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCallback"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Internal/CreateBankStatement": {
+      "post": {
+        "tags": ["Internal"],
+        "summary": "CreateBankStatement",
+        "operationId": "partner.Internal-CreateBankStatement",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/iqCreateBankStatementRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Inventory/ListInventoryLevels": {
+      "post": {
+        "tags": ["Inventory"],
+        "summary": "ListInventoryLevels",
+        "operationId": "partner.Inventory-ListInventoryLevels",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListInventoryLevelsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrInventoryLevelsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Misc/CurrentAccount": {
+      "post": {
+        "tags": ["Misc"],
+        "summary": "CurrentAccount",
+        "operationId": "partner.Misc-CurrentAccount",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrPartner"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Misc/GetLocationList": {
+      "post": {
+        "tags": ["Misc"],
+        "summary": "GetLocationList",
+        "operationId": "partner.Misc-GetLocationList",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrLocationResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Misc/VersionInfo": {
+      "post": {
+        "tags": ["Misc"],
+        "summary": "VersionInfo",
+        "operationId": "partner.Misc-VersionInfo",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktVersionInfoResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Order/CancelOrder": {
+      "post": {
+        "tags": ["Order"],
+        "summary": "CancelOrder",
+        "operationId": "partner.Order-CancelOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCancelOrderRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Order/ConfirmOrder": {
+      "post": {
+        "tags": ["Order"],
+        "summary": "ConfirmOrder",
+        "operationId": "partner.Order-ConfirmOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrConfirmOrderRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Order/CreateOrder": {
+      "post": {
+        "tags": ["Order"],
+        "summary": "CreateOrder",
+        "operationId": "partner.Order-CreateOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateOrderRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrderWithoutShipping"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Order/GetOrder": {
+      "post": {
+        "tags": ["Order"],
+        "summary": "GetOrder",
+        "operationId": "partner.Order-GetOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrOrderIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrderAndFulfillments"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Order/ListOrders": {
+      "post": {
+        "tags": ["Order"],
+        "summary": "ListOrders",
+        "operationId": "partner.Order-ListOrders",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListOrdersRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrdersResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Product/CreateProduct": {
+      "post": {
+        "tags": ["Product"],
+        "summary": "CreateProduct",
+        "operationId": "partner.Product-CreateProduct",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateProductRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopProduct"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Product/DeleteProduct": {
+      "post": {
+        "tags": ["Product"],
+        "summary": "DeleteProduct",
+        "operationId": "partner.Product-DeleteProduct",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetProductRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Product/GetProduct": {
+      "post": {
+        "tags": ["Product"],
+        "summary": "GetProduct",
+        "operationId": "partner.Product-GetProduct",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetProductRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopProduct"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Product/ListProducts": {
+      "post": {
+        "tags": ["Product"],
+        "summary": "ListProducts",
+        "operationId": "partner.Product-ListProducts",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListProductsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopProductsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Product/UpdateProduct": {
+      "post": {
+        "tags": ["Product"],
+        "summary": "UpdateProduct",
+        "operationId": "partner.Product-UpdateProduct",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateProductRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopProduct"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollection/CreateCollection": {
+      "post": {
+        "tags": ["ProductCollection"],
+        "summary": "CreateCollection",
+        "operationId": "partner.ProductCollection-CreateCollection",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateCollectionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrProductCollection"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollection/DeleteCollection": {
+      "post": {
+        "tags": ["ProductCollection"],
+        "summary": "DeleteCollection",
+        "operationId": "partner.ProductCollection-DeleteCollection",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetCollectionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollection/GetCollection": {
+      "post": {
+        "tags": ["ProductCollection"],
+        "summary": "GetCollection",
+        "operationId": "partner.ProductCollection-GetCollection",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetCollectionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrProductCollection"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollection/ListCollections": {
+      "post": {
+        "tags": ["ProductCollection"],
+        "summary": "ListCollections",
+        "operationId": "partner.ProductCollection-ListCollections",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListCollectionsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrProductCollectionsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollection/UpdateCollection": {
+      "post": {
+        "tags": ["ProductCollection"],
+        "summary": "UpdateCollection",
+        "operationId": "partner.ProductCollection-UpdateCollection",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateCollectionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrProductCollection"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollectionRelationship/CreateRelationship": {
+      "post": {
+        "tags": ["ProductCollectionRelationship"],
+        "summary": "CreateRelationship",
+        "operationId": "partner.ProductCollectionRelationship-CreateRelationship",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateProductCollectionRelationshipRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollectionRelationship/DeleteRelationship": {
+      "post": {
+        "tags": ["ProductCollectionRelationship"],
+        "summary": "DeleteRelationship",
+        "operationId": "partner.ProductCollectionRelationship-DeleteRelationship",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrRemoveProductCollectionRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.ProductCollectionRelationship/ListRelationships": {
+      "post": {
+        "tags": ["ProductCollectionRelationship"],
+        "summary": "ListRelationships",
+        "operationId": "partner.ProductCollectionRelationship-ListRelationships",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListProductCollectionRelationshipsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrProductCollectionRelationshipsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Shipping/CancelOrder": {
+      "post": {
+        "tags": ["Shipping"],
+        "summary": "CancelOrder",
+        "operationId": "partner.Shipping-CancelOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCancelOrderRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrderAndFulfillments"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Shipping/CreateAndConfirmOrder": {
+      "post": {
+        "tags": ["Shipping"],
+        "summary": "CreateAndConfirmOrder",
+        "operationId": "partner.Shipping-CreateAndConfirmOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateAndConfirmOrderRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrderAndFulfillments"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Shipping/GetFulfillment": {
+      "post": {
+        "tags": ["Shipping"],
+        "summary": "GetFulfillment",
+        "operationId": "partner.Shipping-GetFulfillment",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrFulfillmentIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrFulfillment"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Shipping/GetOrder": {
+      "post": {
+        "tags": ["Shipping"],
+        "summary": "GetOrder",
+        "operationId": "partner.Shipping-GetOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrOrderIDRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrOrderAndFulfillments"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Shipping/GetShippingServices": {
+      "post": {
+        "tags": ["Shipping"],
+        "summary": "GetShippingServices",
+        "operationId": "partner.Shipping-GetShippingServices",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetShippingServicesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrGetShippingServicesResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Shop/AuthorizeShop": {
+      "post": {
+        "tags": ["Shop"],
+        "summary": "AuthorizeShop",
+        "operationId": "partner.Shop-AuthorizeShop",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/iqAuthorizeShopRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/iqAuthorizeShopResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Shop/CreateAccountUser": {
+      "post": {
+        "tags": ["Shop"],
+        "summary": "CreateAccountUser",
+        "operationId": "partner.Shop-CreateAccountUser",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/iqCreateAccountUserRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/baUser"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Shop/CurrentShop": {
+      "post": {
+        "tags": ["Shop"],
+        "summary": "CurrentShop",
+        "operationId": "partner.Shop-CurrentShop",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/baPublicAccountInfo"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Shop/GetAccountUsers": {
+      "post": {
+        "tags": ["Shop"],
+        "summary": "GetAccountUsers",
+        "operationId": "partner.Shop-GetAccountUsers",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/iqGetAccountUsersRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/iqGetAccountUsersResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Variant/CreateVariant": {
+      "post": {
+        "tags": ["Variant"],
+        "summary": "CreateVariant",
+        "operationId": "partner.Variant-CreateVariant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateVariantRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopVariant"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Variant/DeleteVariant": {
+      "post": {
+        "tags": ["Variant"],
+        "summary": "DeleteVariant",
+        "operationId": "partner.Variant-DeleteVariant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetVariantRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Variant/GetVariant": {
+      "post": {
+        "tags": ["Variant"],
+        "summary": "GetVariant",
+        "operationId": "partner.Variant-GetVariant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetVariantRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopVariant"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Variant/ListVariants": {
+      "post": {
+        "tags": ["Variant"],
+        "summary": "ListVariants",
+        "operationId": "partner.Variant-ListVariants",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListVariantsRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopVariantsResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Variant/UpdateVariant": {
+      "post": {
+        "tags": ["Variant"],
+        "summary": "UpdateVariant",
+        "operationId": "partner.Variant-UpdateVariant",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrUpdateVariantRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrShopVariant"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Webhook/CreateWebhook": {
+      "post": {
+        "tags": ["Webhook"],
+        "summary": "CreateWebhook",
+        "operationId": "partner.Webhook-CreateWebhook",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateWebhookRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrWebhook"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Webhook/DeleteWebhook": {
+      "post": {
+        "tags": ["Webhook"],
+        "summary": "DeleteWebhook",
+        "operationId": "partner.Webhook-DeleteWebhook",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrDeleteWebhookRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrWebhooksResponse"
+            }
+          }
+        }
+      }
+    },
+    "/v1/partner.Webhook/GetWebhooks": {
+      "post": {
+        "tags": ["Webhook"],
+        "summary": "GetWebhooks",
+        "operationId": "partner.Webhook-GetWebhooks",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ktEmpty"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrWebhooksResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/AuthorizeOA": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "AuthorizeOA",
+        "operationId": "partner.Zalo-AuthorizeOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrAuthorizeOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrAuthorizeOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/CheckConsent": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "CheckConsent",
+        "operationId": "partner.Zalo-CheckConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCheckConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrCheckConsentResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ConnectOA": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ConnectOA",
+        "operationId": "partner.Zalo-ConnectOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrConnectOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlShopOA"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/CreateJourney": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "CreateJourney",
+        "operationId": "partner.Zalo-CreateJourney",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateJourneyRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAJourney"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/CreateTemplate": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "CreateTemplate",
+        "operationId": "partner.Zalo-CreateTemplate",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrCreateTemplateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOATemplate"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/GetJourney": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "GetJourney",
+        "operationId": "partner.Zalo-GetJourney",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetJourneyRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAJourney"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/GetMessage": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "GetMessage",
+        "operationId": "partner.Zalo-GetMessage",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetMessageRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAMessage"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/GetTemplate": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "GetTemplate",
+        "operationId": "partner.Zalo-GetTemplate",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrGetTemplateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOATemplate"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListJourneys": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ListJourneys",
+        "operationId": "partner.Zalo-ListJourneys",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListJourneysRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrListJourneysResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListMessages": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ListMessages",
+        "operationId": "partner.Zalo-ListMessages",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListMessagesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrListMessagesResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListOA": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ListOA",
+        "operationId": "partner.Zalo-ListOA",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListOARequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrListOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListRequestConsent": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ListRequestConsent",
+        "operationId": "partner.Zalo-ListRequestConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListRequestConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrListRequestConsentResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/ListTemplates": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "ListTemplates",
+        "operationId": "partner.Zalo-ListTemplates",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrListTemplatesRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrListTemplatesResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/RefreshToken": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "RefreshToken",
+        "operationId": "partner.Zalo-RefreshToken",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrRefreshTokenRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrAuthorizeOAResponse"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/RequestConsent": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "RequestConsent",
+        "operationId": "partner.Zalo-RequestConsent",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrRequestConsentRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAConsent"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/SendZNS": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "SendZNS",
+        "operationId": "partner.Zalo-SendZNS",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrSendZNSRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAMessage"
+            }
+          }
+        }
+      }
+    },
+    "$BASE_URL.Zalo/SendZNSJourney": {
+      "post": {
+        "tags": ["Zalo"],
+        "summary": "SendZNSJourney",
+        "operationId": "partner.Zalo-SendZNSJourney",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mrSendZNSJourneyRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A successful response",
+            "schema": {
+              "$ref": "#/definitions/mrZlOAMessage"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "baCoordinates": {
+      "type": "object",
+      "properties": {
+        "latitude": {
+          "type": "integer",
+          "format": "float32"
+        },
+        "longitude": {
+          "type": "integer",
+          "format": "float32"
+        }
+      }
+    },
+    "baPublicAccountInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "image_url": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/jjAccountType"
+        },
+        "website": {
+          "type": "string"
+        }
+      }
+    },
+    "baUser": {
+      "description": "Represents a user in eTop system. The user may or may not have associated accounts.\n",
+      "type": "object",
+      "required": [
+        "id",
+        "full_name",
+        "short_name",
+        "phone",
+        "email",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "block_reason": {
+          "type": "string"
+        },
+        "blocked_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "email": {
+          "type": "string"
+        },
+        "email_verification_sent_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "email_verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_blocked": {
+          "type": "boolean"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "phone_verification_sent_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "phone_verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ref_aff": {
+          "type": "string"
+        },
+        "ref_sale": {
+          "type": "string"
+        },
+        "short_name": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/definitions/djUserSource"
+        },
+        "total_shop": {
+          "type": "integer"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "bjState": {
+      "type": "string",
+      "enum": [
+        "default",
+        "created",
+        "assigning",
+        "picking",
+        "delivering",
+        "delivered",
+        "returning",
+        "returned",
+        "unknown",
+        "undeliverable",
+        "cancelled"
+      ]
+    },
+    "blStatus": {
+      "type": "string",
+      "enum": ["Z", "P", "N"]
+    },
+    "bmStatus": {
+      "type": "string",
+      "enum": ["Z", "P", "S", "N"]
+    },
+    "bnStatus": {
+      "type": "string",
+      "enum": ["Z", "P", "S", "N", "NS"]
+    },
+    "bwShippingProvider": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "all",
+        "manual",
+        "ghn",
+        "ghtk",
+        "vtpost",
+        "etop",
+        "partner",
+        "ninjavan",
+        "dhl",
+        "ntx",
+        "vnpost"
+      ]
+    },
+    "cdConnectionMethod": {
+      "description": "Deprecated values: \"topship\"\\n",
+      "type": "string",
+      "enum": ["unknown", "builtin", "direct"]
+    },
+    "csTryOnCode": {
+      "type": "string",
+      "enum": ["unknown", "none", "open", "try"]
+    },
+    "djUserSource": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "psx",
+        "etop",
+        "topship",
+        "ts_app_android",
+        "ts_app_ios",
+        "ts_app_web",
+        "partner",
+        "etop_app_ios",
+        "etop_app_android",
+        "telecom"
+      ]
+    },
+    "dkAttribute": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        }
+      }
+    },
+    "dqCallType": {
+      "type": "string",
+      "enum": ["unknown", "audio", "video", "audio_and_video"]
+    },
+    "eeDeliveryStatus": {
+      "type": "string",
+      "enum": ["unknown", "received", "seen"]
+    },
+    "flAccountUserExtended": {
+      "type": "object",
+      "properties": {
+        "account_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "department_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "phone": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "short_name": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "geOAQuality": {
+      "type": "string",
+      "enum": ["unknown", "UNDEFINED", "LOW", "MEDIUM", "HIGH"]
+    },
+    "iqAuthorizeShopRequest": {
+      "type": "object",
+      "properties": {
+        "config": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/jlAuthorizeShopConfig"
+          }
+        },
+        "email": {
+          "type": "string"
+        },
+        "external_shop_id": {
+          "type": "string"
+        },
+        "external_user_id": {
+          "type": "string"
+        },
+        "extra_token": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "redirect_url": {
+          "type": "string"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "shop_name": {
+          "type": "string"
+        }
+      }
+    },
+    "iqAuthorizeShopResponse": {
+      "type": "object",
+      "properties": {
+        "auth_token": {
+          "type": "string"
+        },
+        "auth_url": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "expires_in": {
+          "type": "integer"
+        },
+        "meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "msg": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "iqCreateAccountUserRequest": {
+      "type": "object",
+      "properties": {
+        "full_name": {
+          "type": "string"
+        },
+        "password": {
+          "description": "Roles    []shop_user_role.UserRole `json:\"roles\"`\n",
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "iqCreateBankStatementRequest": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "other_info": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "sender_bank_account": {
+          "type": "string"
+        },
+        "sender_name": {
+          "type": "string"
+        },
+        "transaction_id": {
+          "type": "string"
+        },
+        "transfered_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "iqFilterGetAccountUsersRequest": {
+      "type": "object",
+      "properties": {
+        "extension_number": {
+          "$ref": "#/definitions/kfFullTextSearch"
+        },
+        "has_extension": {
+          "type": "boolean"
+        },
+        "name": {
+          "$ref": "#/definitions/kfFullTextSearch"
+        },
+        "phone": {
+          "$ref": "#/definitions/kfFullTextSearch"
+        },
+        "user_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        }
+      }
+    },
+    "iqGetAccountUsersRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/iqFilterGetAccountUsersRequest"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "iqGetAccountUsersResponse": {
+      "type": "object",
+      "properties": {
+        "account_users": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/flAccountUserExtended"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "jfCallDirection": {
+      "type": "string",
+      "enum": ["unknown", "in", "out", "ext", "ext_in", "ext_out"]
+    },
+    "jjAccountType": {
+      "type": "string",
+      "enum": ["unknown", "partner", "shop", "affiliate", "carrier", "etop"]
+    },
+    "jlAuthorizeShopConfig": {
+      "type": "string",
+      "enum": ["shipment"]
+    },
+    "jwCallState": {
+      "type": "string",
+      "enum": ["unknown", "answered", "not_answered"]
+    },
+    "kfFullTextSearch": {
+      "type": "string"
+    },
+    "kfIDs": {
+      "description": "Filter by id value\n",
+      "type": "string"
+    },
+    "kjDurationFilter": {
+      "type": "string",
+      "enum": [
+        "unknow",
+        "equal",
+        "greater_than",
+        "less_than",
+        "greater_than_or_equal_to",
+        "less_than_or_equal_to"
+      ]
+    },
+    "ktCursorPageInfo": {
+      "type": "object",
+      "properties": {
+        "after": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "next": {
+          "type": "string"
+        },
+        "prev": {
+          "type": "string"
+        },
+        "sort": {
+          "type": "string"
+        }
+      }
+    },
+    "ktCursorPaging": {
+      "type": "object",
+      "properties": {
+        "after": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "sort": {
+          "type": "string"
+        }
+      }
+    },
+    "ktEmpty": {
+      "type": "object"
+    },
+    "ktError": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "msg": {
+          "type": "string"
+        }
+      }
+    },
+    "ktIDRequest": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "ktUpdatedResponse": {
+      "type": "object",
+      "properties": {
+        "updated": {
+          "type": "integer"
+        }
+      }
+    },
+    "ktVersionInfoResponse": {
+      "type": "object",
+      "properties": {
+        "meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "service": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "ljCustomerType": {
+      "description": "Deprecated values: \"independent\"\\n",
+      "type": "string",
+      "enum": ["unknown", "individual", "organization", "anonymous"]
+    },
+    "miSubstate": {
+      "type": "string",
+      "enum": [
+        "cancelled",
+        "not_ready_to_pick",
+        "ready_to_pick",
+        "picked",
+        "delivering",
+        "delivered",
+        "crosschecked",
+        "pick_fail",
+        "pick_delay",
+        "delivery_fail",
+        "delivery_delay",
+        "returned_crosschecked",
+        "picking",
+        "undeliverable",
+        "returning",
+        "returned",
+        "shipper_picked",
+        "shipper_pick_fail",
+        "shipper_pick_delay",
+        "shipper_delivered",
+        "shipper_delivery_fail",
+        "shipper_delivery_delay",
+        "notify_return",
+        "return_delay",
+        "devivery_giveup",
+        "return_fail",
+        "cancelling"
+      ]
+    },
+    "mrAddCustomerRequest": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "group_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrAssignUserToExtensionRequest": {
+      "type": "object",
+      "properties": {
+        "extension_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrAuthorizeOARequest": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "app_secret": {
+          "type": "string"
+        },
+        "redirect_uri": {
+          "type": "string"
+        }
+      }
+    },
+    "mrAuthorizeOAResponse": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCallLogFilter": {
+      "type": "object",
+      "properties": {
+        "call_number": {
+          "description": "Caller or callee\n",
+          "type": "string"
+        },
+        "call_state": {
+          "$ref": "#/definitions/jwCallState"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "department_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "direction": {
+          "$ref": "#/definitions/jfCallDirection"
+        },
+        "duration": {
+          "$ref": "#/definitions/ozDurationFilter"
+        },
+        "extension_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_session_id": {
+          "type": "string"
+        },
+        "hotline_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCallLogsResponse": {
+      "type": "object",
+      "properties": {
+        "call_logs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShopCallLog"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrCallTarget": {
+      "type": "object",
+      "properties": {
+        "add_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "answered_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "end_reason": {
+          "type": "string"
+        },
+        "ended_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "fail_code": {
+          "type": "integer"
+        },
+        "ring_duration": {
+          "type": "integer"
+        },
+        "ring_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string"
+        },
+        "target_number": {
+          "type": "string"
+        },
+        "trunk_name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCallback": {
+      "type": "object",
+      "properties": {
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrChange"
+          }
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCancelFulfillmentRequest": {
+      "type": "object",
+      "properties": {
+        "cancel_reason": {
+          "type": "string"
+        },
+        "fulfillment_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCancelOrderRequest": {
+      "type": "object",
+      "properties": {
+        "cancel_reason": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCarrierInfo": {
+      "type": "object",
+      "properties": {
+        "image_url": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrChange": {
+      "type": "object",
+      "properties": {
+        "change_type": {
+          "type": "string"
+        },
+        "changed": {
+          "$ref": "#/definitions/mrChangeOneOf"
+        },
+        "entity": {
+          "type": "string"
+        },
+        "latest": {
+          "$ref": "#/definitions/mrLatestOneOf"
+        },
+        "time": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrChangeOneOf": {
+      "type": "object",
+      "properties": {
+        "customer": {
+          "$ref": "#/definitions/mrCustomer"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrCustomerAddress"
+        },
+        "customer_group": {
+          "$ref": "#/definitions/mrCustomerGroup"
+        },
+        "customer_group_relationship": {
+          "$ref": "#/definitions/mrCustomerGroupRelationship"
+        },
+        "fulfillment": {
+          "$ref": "#/definitions/mrFulfillment"
+        },
+        "inventory_level": {
+          "$ref": "#/definitions/mrInventoryLevel"
+        },
+        "order": {
+          "$ref": "#/definitions/mrOrder"
+        },
+        "product": {
+          "$ref": "#/definitions/mrShopProduct"
+        },
+        "product_collection": {
+          "$ref": "#/definitions/mrProductCollection"
+        },
+        "product_collection_relationship": {
+          "$ref": "#/definitions/mrProductCollectionRelationship"
+        },
+        "shipnow_fulfillment": {
+          "$ref": "#/definitions/mrShipnowFulfillment"
+        },
+        "variant": {
+          "$ref": "#/definitions/mrShopVariant"
+        }
+      }
+    },
+    "mrCheckConsentRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCheckConsentResponse": {
+      "type": "object",
+      "properties": {
+        "error": {
+          "type": "integer"
+        },
+        "expired_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "message": {
+          "type": "string"
+        }
+      }
+    },
+    "mrConfirmOrderRequest": {
+      "type": "object",
+      "properties": {
+        "auto_inventory_voucher": {
+          "allOf": [
+            {
+              "description": "enum ('create', 'confirm')\n"
+            },
+            {
+              "$ref": "#/definitions/rtAutoInventoryVoucher"
+            }
+          ]
+        },
+        "inventory_policy": {
+          "allOf": [
+            {
+              "description": "enum ('obey', 'ignore')\n"
+            },
+            {
+              "$ref": "#/definitions/rdInventoryPolicy"
+            }
+          ]
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrConnectOARequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "state": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrCoordinates": {
+      "type": "object",
+      "properties": {
+        "latitude": {
+          "type": "integer",
+          "format": "float32"
+        },
+        "longitude": {
+          "type": "integer",
+          "format": "float32"
+        }
+      }
+    },
+    "mrCreateAndConfirmOrderRequest": {
+      "type": "object",
+      "properties": {
+        "basket_value": {
+          "description": "basket_value = SUM(lines.retail_price)\n",
+          "type": "integer"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "external_url": {
+          "type": "string"
+        },
+        "fee_lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/qdOrderFeeLine"
+          }
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrderLine"
+          }
+        },
+        "order_discount": {
+          "type": "integer"
+        },
+        "order_note": {
+          "type": "string"
+        },
+        "shipping": {
+          "$ref": "#/definitions/mrOrderShipping"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "total_amount": {
+          "type": "integer"
+        },
+        "total_discount": {
+          "type": "integer"
+        },
+        "total_fee": {
+          "type": "integer"
+        },
+        "total_items": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrCreateCollectionRequest": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "short_desc": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateCustomerAddressRequest": {
+      "type": "object",
+      "required": [
+        "customer_id",
+        "address1",
+        "full_name",
+        "phone",
+        "province",
+        "district",
+        "ward"
+      ],
+      "properties": {
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "coordinates": {
+          "$ref": "#/definitions/mrCoordinates"
+        },
+        "country": {
+          "type": "string"
+        },
+        "customer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "district": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateCustomerGroupRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateCustomerRequest": {
+      "type": "object",
+      "required": ["full_name", "phone"],
+      "properties": {
+        "birthday": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "gender": {
+          "$ref": "#/definitions/pwGender"
+        },
+        "note": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "type": {
+          "allOf": [
+            {
+              "description": "enum ('independent', 'individual', 'organization')\n\nDeprecated values: \"independent\"\\n"
+            },
+            {
+              "$ref": "#/definitions/ljCustomerType"
+            }
+          ]
+        }
+      }
+    },
+    "mrCreateExtensionRequest": {
+      "type": "object",
+      "properties": {
+        "extension_number": {
+          "type": "integer"
+        },
+        "hotline_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCreateFulfillmentRequest": {
+      "type": "object",
+      "properties": {
+        "chargeable_weight": {
+          "type": "integer"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "gross_weight": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "include_insurance": {
+          "type": "boolean"
+        },
+        "length": {
+          "type": "integer"
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "pickup_address": {
+          "$ref": "#/definitions/qdOrderAddress"
+        },
+        "return_address": {
+          "$ref": "#/definitions/qdOrderAddress"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/qdOrderAddress"
+        },
+        "shipping_note": {
+          "type": "string"
+        },
+        "shipping_service_code": {
+          "type": "string"
+        },
+        "shipping_service_fee": {
+          "type": "integer"
+        },
+        "shipping_service_name": {
+          "type": "string"
+        },
+        "shipping_type": {
+          "$ref": "#/definitions/pkShippingType"
+        },
+        "shop_carrier_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "try_on": {
+          "$ref": "#/definitions/csTryOnCode"
+        },
+        "width": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrCreateJourneyRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateOrderRequest": {
+      "type": "object",
+      "properties": {
+        "basket_value": {
+          "description": "basket_value = SUM(lines.retail_price)\n",
+          "type": "integer"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "external_url": {
+          "type": "string"
+        },
+        "fee_lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/qdOrderFeeLine"
+          }
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrderLine"
+          }
+        },
+        "order_discount": {
+          "type": "integer"
+        },
+        "order_note": {
+          "type": "string"
+        },
+        "payment_method": {
+          "$ref": "#/definitions/yiPaymentMethod"
+        },
+        "shipping": {
+          "$ref": "#/definitions/mrOrderShipping"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "total_amount": {
+          "type": "integer"
+        },
+        "total_discount": {
+          "type": "integer"
+        },
+        "total_fee": {
+          "type": "integer"
+        },
+        "total_items": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrCreateProductCollectionRelationshipRequest": {
+      "type": "object",
+      "properties": {
+        "collection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "product_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCreateProductRequest": {
+      "type": "object",
+      "properties": {
+        "brand_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "cost_price": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateTemplateRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "type": {
+          "$ref": "#/definitions/uqTemplateType"
+        }
+      }
+    },
+    "mrCreateVariantRequest": {
+      "type": "object",
+      "properties": {
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/dkAttribute"
+          }
+        },
+        "code": {
+          "type": "string"
+        },
+        "cost_price": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "product_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCreateWebhookRequest": {
+      "type": "object",
+      "properties": {
+        "entities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/njEntityType"
+          }
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metadata": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCustomer": {
+      "type": "object",
+      "properties": {
+        "birthday": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "email": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "gender": {
+          "$ref": "#/definitions/pwGender"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "note": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "type": {
+          "$ref": "#/definitions/ljCustomerType"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrCustomerAddress": {
+      "type": "object",
+      "properties": {
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "coordinates": {
+          "$ref": "#/definitions/baCoordinates"
+        },
+        "customer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "district": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCustomerAddressFilter": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "$ref": "#/definitions/kfIDs"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mrCustomerAddressesResponse": {
+      "type": "object",
+      "properties": {
+        "addresses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrCustomerAddress"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrCustomerFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrCustomerGroup": {
+      "type": "object",
+      "properties": {
+        "deleted": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCustomerGroupFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrCustomerGroupRelationship": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "group_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrCustomerGroupRelationshipFilter": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "$ref": "#/definitions/kfIDs"
+        },
+        "group_id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrCustomerGroupRelationshipsResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "relationship": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrCustomerGroupRelationship"
+          }
+        }
+      }
+    },
+    "mrCustomerGroupsResponse": {
+      "type": "object",
+      "properties": {
+        "customer_groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrCustomerGroup"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrCustomersResponse": {
+      "type": "object",
+      "properties": {
+        "customers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrCustomer"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrDeleteCustomerRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrDeleteWebhookRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrDistrict": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "wards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrWard"
+          }
+        }
+      }
+    },
+    "mrExtension": {
+      "type": "object",
+      "properties": {
+        "account_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "extension_number": {
+          "type": "string"
+        },
+        "extension_password": {
+          "type": "string"
+        },
+        "hotline_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "state": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "subscription_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "tenant_domain": {
+          "type": "string"
+        },
+        "tenant_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrExtensionInfo": {
+      "type": "object",
+      "properties": {
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "extension_number": {
+          "type": "string"
+        },
+        "extension_password": {
+          "type": "string"
+        },
+        "tenant_domain": {
+          "type": "string"
+        }
+      }
+    },
+    "mrFilterListJourneys": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        }
+      }
+    },
+    "mrFilterListMessages": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "msg_type": {
+          "$ref": "#/definitions/nqMessageType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      }
+    },
+    "mrFilterListOA": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "name": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrFilterListTemplates": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "template_name": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/uqTemplateType"
+        }
+      }
+    },
+    "mrFulfillment": {
+      "type": "object",
+      "properties": {
+        "actual_cod_amount": {
+          "type": "integer"
+        },
+        "actual_shipping_service_fee": {
+          "type": "integer"
+        },
+        "basket_value": {
+          "type": "integer"
+        },
+        "cancel_reason": {
+          "type": "string"
+        },
+        "cancelled_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "carrier": {
+          "$ref": "#/definitions/bwShippingProvider"
+        },
+        "chargeable_weight": {
+          "type": "integer"
+        },
+        "closed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "confirm_status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "estimated_delivery_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "estimated_pickup_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "etop_payment_status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_shipping_data": {
+          "type": "string"
+        },
+        "external_shipping_note": {
+          "type": "string"
+        },
+        "external_sort_code": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "include_insurance": {
+          "type": "boolean"
+        },
+        "is_partial_delivery": {
+          "type": "boolean"
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "pickup_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "return_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "self_url": {
+          "type": "string"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "shipping_code": {
+          "type": "string"
+        },
+        "shipping_note": {
+          "type": "string"
+        },
+        "shipping_service_code": {
+          "type": "string"
+        },
+        "shipping_service_fee": {
+          "type": "integer"
+        },
+        "shipping_service_name": {
+          "type": "string"
+        },
+        "shipping_state": {
+          "$ref": "#/definitions/sfState"
+        },
+        "shipping_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "shipping_substate": {
+          "$ref": "#/definitions/miSubstate"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "total_items": {
+          "type": "integer"
+        },
+        "try_on": {
+          "$ref": "#/definitions/csTryOnCode"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrFulfillmentIDRequest": {
+      "type": "object",
+      "properties": {
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "shipping_code": {
+          "type": "string"
+        }
+      }
+    },
+    "mrFulfillmentsResponse": {
+      "type": "object",
+      "properties": {
+        "fulfillments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrFulfillment"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrGetCollectionRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrGetCustomerRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrGetDriverConfigResponse": {
+      "type": "object",
+      "properties": {
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "push_head": {
+          "type": "string"
+        },
+        "push_id": {
+          "type": "string"
+        },
+        "sip_domain": {
+          "type": "string"
+        },
+        "sip_port": {
+          "type": "integer"
+        },
+        "transport": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "websocket_url": {
+          "type": "string"
+        }
+      }
+    },
+    "mrGetExtensionInfoRequest": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "extension_number": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    },
+    "mrGetExtensionsRequest": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrGetExtensionsResponse": {
+      "type": "object",
+      "properties": {
+        "extensions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrExtension"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrGetHotLinesRequest": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrGetHotLinesResponse": {
+      "type": "object",
+      "properties": {
+        "hotlines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrHotline"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrGetJourneyRequest": {
+      "type": "object",
+      "properties": {
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrGetMessageRequest": {
+      "type": "object",
+      "properties": {
+        "msg_id": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrGetProductRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrGetShippingServicesRequest": {
+      "type": "object",
+      "properties": {
+        "basket_value": {
+          "type": "integer"
+        },
+        "chargeable_weight": {
+          "description": "in gram (g)\n",
+          "type": "integer"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "connection_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "gross_weight": {
+          "description": "in gram (g)\n",
+          "type": "integer"
+        },
+        "height": {
+          "description": "in centimetre (cm)\n",
+          "type": "integer"
+        },
+        "include_insurance": {
+          "type": "boolean"
+        },
+        "length": {
+          "description": "in centimetre (cm)\n",
+          "type": "integer"
+        },
+        "pickup_address": {
+          "$ref": "#/definitions/mrLocationAddress"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrLocationAddress"
+        },
+        "width": {
+          "description": "in centimetre (cm)\n",
+          "type": "integer"
+        }
+      }
+    },
+    "mrGetShippingServicesResponse": {
+      "type": "object",
+      "properties": {
+        "services": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShippingService"
+          }
+        }
+      }
+    },
+    "mrGetTemplateRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "template_id": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrGetVariantRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrHotline": {
+      "type": "object",
+      "properties": {
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "connection_method": {
+          "$ref": "#/definitions/cdConnectionMethod"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "description": {
+          "type": "string"
+        },
+        "hotline": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_free_charge": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "network": {
+          "$ref": "#/definitions/tcMobileNetwork"
+        },
+        "owner_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrInventoryLevel": {
+      "type": "object",
+      "properties": {
+        "available_quantity": {
+          "type": "integer"
+        },
+        "picked_quantity": {
+          "type": "integer"
+        },
+        "reserved_quantity": {
+          "type": "integer"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "variant_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrInventoryLevelsResponse": {
+      "type": "object",
+      "properties": {
+        "inventory_levels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrInventoryLevel"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrLatestOneOf": {
+      "type": "object",
+      "properties": {
+        "customer": {
+          "$ref": "#/definitions/mrCustomer"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrCustomerAddress"
+        },
+        "customer_group": {
+          "$ref": "#/definitions/mrCustomerGroup"
+        },
+        "customer_group_relationship": {
+          "$ref": "#/definitions/mrCustomerGroupRelationship"
+        },
+        "fulfillment": {
+          "$ref": "#/definitions/mrFulfillment"
+        },
+        "inventory_level": {
+          "$ref": "#/definitions/mrInventoryLevel"
+        },
+        "order": {
+          "$ref": "#/definitions/mrOrder"
+        },
+        "product": {
+          "$ref": "#/definitions/mrShopProduct"
+        },
+        "product_collection": {
+          "$ref": "#/definitions/mrProductCollection"
+        },
+        "product_collection_relationship": {
+          "$ref": "#/definitions/mrProductCollectionRelationship"
+        },
+        "shipnow_fulfillment": {
+          "$ref": "#/definitions/mrShipnowFulfillment"
+        },
+        "variant": {
+          "$ref": "#/definitions/mrShopVariant"
+        }
+      }
+    },
+    "mrListCallLogsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrCallLogFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListCollectionsFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrListCollectionsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListCollectionsFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListCustomerAddressesRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrCustomerAddressFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListCustomerGroupRelationshipsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrCustomerGroupRelationshipFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListCustomerGroupsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrCustomerGroupFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListCustomersRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrCustomerFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListFulfillmentsFilter": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrListFulfillmentsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListFulfillmentsFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListInventoryLevelsFilter": {
+      "type": "object",
+      "properties": {
+        "variant_id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrListInventoryLevelsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListInventoryLevelsFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListJourneysRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrFilterListJourneys"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListJourneysResponse": {
+      "type": "object",
+      "properties": {
+        "journeys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrZlOAJourney"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrListMessagesRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrFilterListMessages"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListMessagesResponse": {
+      "type": "object",
+      "properties": {
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrZlOAMessage"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrListOARequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrFilterListOA"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListOAResponse": {
+      "type": "object",
+      "properties": {
+        "accounts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrZlShopOA"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrListOrdersFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrListOrdersRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListOrdersFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListProductCollectionRelationshipsFilter": {
+      "type": "object",
+      "properties": {
+        "collection_id": {
+          "$ref": "#/definitions/kfIDs"
+        },
+        "product_id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrListProductCollectionRelationshipsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListProductCollectionRelationshipsFilter"
+        },
+        "include_deleted": {
+          "description": "**TODO:** add cursor paging\nPaging         *common.CursorPaging                     `json:\"paging\"`\n",
+          "type": "boolean"
+        }
+      }
+    },
+    "mrListProductsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrProductFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListRequestConsentFilter": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "date_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        },
+        "reply_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrListRequestConsentRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrListRequestConsentFilter"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListRequestConsentResponse": {
+      "type": "object",
+      "properties": {
+        "consents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrZlOAConsent"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrListTemplatesRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrFilterListTemplates"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrListTemplatesResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "templates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrZlOATemplate"
+          }
+        }
+      }
+    },
+    "mrListVariantsRequest": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "$ref": "#/definitions/mrVariantFilter"
+        },
+        "include_deleted": {
+          "type": "boolean"
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPaging"
+        }
+      }
+    },
+    "mrLocationAddress": {
+      "type": "object",
+      "properties": {
+        "district": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrLocationResponse": {
+      "type": "object",
+      "properties": {
+        "provinces": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrProvince"
+          }
+        }
+      }
+    },
+    "mrOrder": {
+      "type": "object",
+      "properties": {
+        "basket_value": {
+          "type": "integer"
+        },
+        "cancel_reason": {
+          "type": "string"
+        },
+        "cancelled_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "closed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "code": {
+          "type": "string"
+        },
+        "confirm_status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "confirmed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "etop_payment_status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_url": {
+          "type": "string"
+        },
+        "fee_lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/qdOrderFeeLine"
+          }
+        },
+        "fulfillment_shipping_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrderLine"
+          }
+        },
+        "order_discount": {
+          "type": "integer"
+        },
+        "order_note": {
+          "type": "string"
+        },
+        "pre_order": {
+          "type": "boolean"
+        },
+        "processed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "self_url": {
+          "type": "string"
+        },
+        "shipping": {
+          "$ref": "#/definitions/mrOrderShipping"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "total_amount": {
+          "type": "integer"
+        },
+        "total_discount": {
+          "type": "integer"
+        },
+        "total_fee": {
+          "type": "integer"
+        },
+        "total_items": {
+          "type": "integer"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrOrderAddress": {
+      "type": "object",
+      "properties": {
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "district": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrOrderAndFulfillments": {
+      "type": "object",
+      "properties": {
+        "fulfillment_errors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ktError"
+          }
+        },
+        "fulfillments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrFulfillment"
+          }
+        },
+        "order": {
+          "$ref": "#/definitions/mrOrder"
+        }
+      }
+    },
+    "mrOrderIDRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrOrderLine": {
+      "type": "object",
+      "properties": {
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/dkAttribute"
+          }
+        },
+        "image_url": {
+          "type": "string"
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "payment_price": {
+          "description": "payment_price = retail_price - discount_per_item\n",
+          "type": "integer"
+        },
+        "product_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "product_name": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "variant_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrOrderShipping": {
+      "type": "object",
+      "properties": {
+        "chargeable_weight": {
+          "type": "integer"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "gross_weight": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "include_insurance": {
+          "description": "**Deprecated:** use connection_id instead\nCarrier          shipping_provider.ShippingProvider `json:\"carrier\"`\n",
+          "type": "boolean"
+        },
+        "length": {
+          "type": "integer"
+        },
+        "pickup_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "return_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "shipping_note": {
+          "type": "string"
+        },
+        "shipping_service_code": {
+          "type": "string"
+        },
+        "shipping_service_fee": {
+          "type": "integer"
+        },
+        "shipping_service_name": {
+          "type": "string"
+        },
+        "try_on": {
+          "$ref": "#/definitions/csTryOnCode"
+        },
+        "width": {
+          "type": "integer"
+        }
+      }
+    },
+    "mrOrderWithoutShipping": {
+      "type": "object",
+      "properties": {
+        "basket_value": {
+          "type": "integer"
+        },
+        "cancel_reason": {
+          "type": "string"
+        },
+        "cancelled_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "closed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "code": {
+          "type": "string"
+        },
+        "confirm_status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "confirmed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "customer_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_url": {
+          "type": "string"
+        },
+        "fee_lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/qdOrderFeeLine"
+          }
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrderLine"
+          }
+        },
+        "order_discount": {
+          "type": "integer"
+        },
+        "order_note": {
+          "type": "string"
+        },
+        "processed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "self_url": {
+          "type": "string"
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrOrderAddress"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "total_amount": {
+          "type": "integer"
+        },
+        "total_discount": {
+          "type": "integer"
+        },
+        "total_fee": {
+          "type": "integer"
+        },
+        "total_items": {
+          "type": "integer"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrOrdersResponse": {
+      "type": "object",
+      "properties": {
+        "orders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrder"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrPartner": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "image_url": {
+          "type": "string"
+        },
+        "meta": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "public_name": {
+          "type": "string"
+        },
+        "recognized_hosts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "redirect_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "type": {
+          "$ref": "#/definitions/jjAccountType"
+        },
+        "website": {
+          "description": "only domain, no scheme\n",
+          "type": "string"
+        },
+        "website_url": {
+          "type": "string"
+        }
+      }
+    },
+    "mrProductCollection": {
+      "type": "object",
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "short_desc": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrProductCollectionRelationship": {
+      "type": "object",
+      "properties": {
+        "collection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "product_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrProductCollectionRelationshipsResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrProductCollectionRelationship"
+          }
+        }
+      }
+    },
+    "mrProductCollectionsResponse": {
+      "type": "object",
+      "properties": {
+        "collections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrProductCollection"
+          }
+        },
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        }
+      }
+    },
+    "mrProductFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrProvince": {
+      "type": "object",
+      "properties": {
+        "districts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrDistrict"
+          }
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrRefreshTokenRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrRemoveCustomerRequest": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "group_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrRemoveProductCollectionRequest": {
+      "type": "object",
+      "properties": {
+        "collection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "product_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrRemoveUserOfExtensionRequest": {
+      "type": "object",
+      "properties": {
+        "extension_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrRequestConsentRequest": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        }
+      }
+    },
+    "mrSendZNSJourneyRequest": {
+      "type": "object",
+      "properties": {
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      }
+    },
+    "mrSendZNSRequest": {
+      "type": "object",
+      "properties": {
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      }
+    },
+    "mrShipnowAddress": {
+      "type": "object",
+      "required": [
+        "full_name",
+        "phone",
+        "province",
+        "district",
+        "address",
+        "coordinates"
+      ],
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "coordinates": {
+          "allOf": [
+            {
+              "description": "Vui lòng cung cấp lat. , long. để lấy được giá chính xác nhất\n"
+            },
+            {
+              "$ref": "#/definitions/mrCoordinates"
+            }
+          ]
+        },
+        "district": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrShipnowDeliveryPoint": {
+      "type": "object",
+      "required": ["gross_weight", "cod_amount"],
+      "properties": {
+        "basket_value": {
+          "type": "integer"
+        },
+        "chargeable_weight": {
+          "type": "integer"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "gross_weight": {
+          "type": "integer"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrOrderLine"
+          }
+        },
+        "shipping_address": {
+          "$ref": "#/definitions/mrShipnowAddress"
+        },
+        "shipping_note": {
+          "type": "string"
+        },
+        "shipping_state": {
+          "allOf": [
+            {
+              "description": "Map với trạng thái của đơn hàng\n"
+            },
+            {
+              "$ref": "#/definitions/bjState"
+            }
+          ]
+        }
+      }
+    },
+    "mrShipnowFulfillment": {
+      "type": "object",
+      "properties": {
+        "actual_shipping_service_fee": {
+          "type": "integer"
+        },
+        "basket_value": {
+          "type": "integer"
+        },
+        "cancel_reason": {
+          "type": "string"
+        },
+        "carrier_info": {
+          "$ref": "#/definitions/mrCarrierInfo"
+        },
+        "chargeable_weight": {
+          "type": "integer"
+        },
+        "cod_amount": {
+          "type": "integer"
+        },
+        "confirm_status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "coupon": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShipnowDeliveryPoint"
+          }
+        },
+        "driver_name": {
+          "type": "string"
+        },
+        "driver_phone": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "gross_weight": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
+        "pickup_address": {
+          "$ref": "#/definitions/mrShipnowAddress"
+        },
+        "shipping_code": {
+          "type": "string"
+        },
+        "shipping_note": {
+          "type": "string"
+        },
+        "shipping_service_code": {
+          "type": "string"
+        },
+        "shipping_service_description": {
+          "type": "string"
+        },
+        "shipping_service_fee": {
+          "type": "integer"
+        },
+        "shipping_service_name": {
+          "type": "string"
+        },
+        "shipping_shared_link": {
+          "type": "string"
+        },
+        "shipping_state": {
+          "$ref": "#/definitions/bjState"
+        },
+        "shipping_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrShippingService": {
+      "type": "object",
+      "properties": {
+        "carrier": {
+          "allOf": [
+            {
+              "description": "**Deprecated:**\n"
+            },
+            {
+              "$ref": "#/definitions/bwShippingProvider"
+            }
+          ]
+        },
+        "carrier_info": {
+          "$ref": "#/definitions/mrCarrierInfo"
+        },
+        "code": {
+          "type": "string"
+        },
+        "estimated_delivery_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "estimated_pickup_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "fee": {
+          "type": "integer"
+        },
+        "name": {
+          "description": "**Deprecated:** use carrier info instead\n",
+          "type": "string"
+        }
+      }
+    },
+    "mrShopCallLog": {
+      "type": "object",
+      "properties": {
+        "call_state": {
+          "$ref": "#/definitions/jwCallState"
+        },
+        "call_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "call_targets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrCallTarget"
+          }
+        },
+        "callee": {
+          "type": "string"
+        },
+        "caller": {
+          "type": "string"
+        },
+        "contact_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "direction": {
+          "$ref": "#/definitions/jfCallDirection"
+        },
+        "duration": {
+          "type": "integer"
+        },
+        "ended_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "extension_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "external_session_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "note": {
+          "type": "string"
+        },
+        "recording_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrShopProduct": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "brand_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "category_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShopVariant"
+          }
+        }
+      }
+    },
+    "mrShopProductsResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "products": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShopProduct"
+          }
+        }
+      }
+    },
+    "mrShopVariant": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/dkAttribute"
+          }
+        },
+        "code": {
+          "type": "string"
+        },
+        "cost_price": {
+          "type": "integer"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "external_code": {
+          "type": "string"
+        },
+        "external_id": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        }
+      }
+    },
+    "mrShopVariantsResponse": {
+      "type": "object",
+      "properties": {
+        "paging": {
+          "$ref": "#/definitions/ktCursorPageInfo"
+        },
+        "shop_variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrShopVariant"
+          }
+        }
+      }
+    },
+    "mrTemplateParam": {
+      "type": "object",
+      "properties": {
+        "accept_null": {
+          "type": "boolean"
+        },
+        "max_length": {
+          "type": "integer"
+        },
+        "min_length": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "require": {
+          "type": "boolean"
+        },
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "mrTenant": {
+      "type": "object",
+      "properties": {
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "connection_method": {
+          "$ref": "#/definitions/cdConnectionMethod"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "owner_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrUpdateCollectionRequest": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "short_desc": {
+          "type": "string"
+        }
+      }
+    },
+    "mrUpdateCustomerAddressRequest": {
+      "type": "object",
+      "properties": {
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "coordinates": {
+          "$ref": "#/definitions/baCoordinates"
+        },
+        "country": {
+          "type": "string"
+        },
+        "district": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        }
+      }
+    },
+    "mrUpdateCustomerGroupRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrUpdateCustomerRequest": {
+      "type": "object",
+      "properties": {
+        "birthday": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "gender": {
+          "$ref": "#/definitions/pwGender"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "note": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "type": {
+          "description": "enum ('individual', 'organization','independent')\n",
+          "type": "string"
+        }
+      }
+    },
+    "mrUpdateHotlineForExtensionRequest": {
+      "type": "object",
+      "properties": {
+        "hotline_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrUpdateProductRequest": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "brand_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "cost_price": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        }
+      }
+    },
+    "mrUpdateVariantRequest": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "cost_price": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "list_price": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "retail_price": {
+          "type": "integer"
+        },
+        "short_desc": {
+          "type": "string"
+        }
+      }
+    },
+    "mrVariantFilter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/kfIDs"
+        }
+      }
+    },
+    "mrWard": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "mrWebhook": {
+      "type": "object",
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/njEntityType"
+          }
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "metadata": {
+          "type": "string"
+        },
+        "states": {
+          "$ref": "#/definitions/mrWebhookStates"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "mrWebhookError": {
+      "type": "object",
+      "properties": {
+        "error": {
+          "type": "string"
+        },
+        "resp_body": {
+          "type": "string"
+        },
+        "resp_status": {
+          "type": "integer"
+        },
+        "retried": {
+          "type": "integer"
+        },
+        "sent_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrWebhookStates": {
+      "type": "object",
+      "properties": {
+        "last_error": {
+          "$ref": "#/definitions/mrWebhookError"
+        },
+        "last_sent_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "state": {
+          "type": "string"
+        }
+      }
+    },
+    "mrWebhooksResponse": {
+      "type": "object",
+      "properties": {
+        "webhooks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrWebhook"
+          }
+        }
+      }
+    },
+    "mrZlOAConsent": {
+      "type": "object",
+      "properties": {
+        "call_type": {
+          "$ref": "#/definitions/dqCallType"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "delivery_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "reason_code": {
+          "$ref": "#/definitions/sqReasonCode"
+        },
+        "reply_status": {
+          "$ref": "#/definitions/bnStatus"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrZlOAJourney": {
+      "type": "object",
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "expired_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "journey_token": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrZlOAMessage": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_status": {
+          "$ref": "#/definitions/eeDeliveryStatus"
+        },
+        "delivery_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "error_message": {
+          "type": "string"
+        },
+        "fee_main": {
+          "type": "integer"
+        },
+        "fee_token": {
+          "type": "integer"
+        },
+        "feedback": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "is_charged": {
+          "type": "boolean"
+        },
+        "journey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg_id": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "rate": {
+          "type": "integer"
+        },
+        "sent_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/bmStatus"
+        },
+        "submit_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "template_data": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "timeout": {
+          "type": "integer"
+        },
+        "tracking_id": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/nqMessageType"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "zl_user_id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "mrZlOATemplate": {
+      "type": "object",
+      "properties": {
+        "apply_template_quota": {
+          "type": "boolean"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "preview_url": {
+          "type": "string"
+        },
+        "price": {
+          "type": "integer"
+        },
+        "template_daily_quota": {
+          "type": "integer"
+        },
+        "template_id": {
+          "type": "integer"
+        },
+        "template_name": {
+          "type": "string"
+        },
+        "template_params": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/mrTemplateParam"
+          }
+        },
+        "template_quality": {
+          "$ref": "#/definitions/ukTemplateQuality"
+        },
+        "template_remaining_quota": {
+          "type": "integer"
+        },
+        "template_status": {
+          "$ref": "#/definitions/ueTemplateStatus"
+        },
+        "template_tag": {
+          "$ref": "#/definitions/usTemplateTag"
+        },
+        "timeout": {
+          "type": "integer"
+        },
+        "type": {
+          "$ref": "#/definitions/uqTemplateType"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "mrZlShopOA": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "avatar": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "connection_method": {
+          "$ref": "#/definitions/cdConnectionMethod"
+        },
+        "cover": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "current_quality": {
+          "$ref": "#/definitions/geOAQuality"
+        },
+        "daily_quota": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "is_verified": {
+          "type": "boolean"
+        },
+        "last_week_quality": {
+          "$ref": "#/definitions/geOAQuality"
+        },
+        "name": {
+          "type": "string"
+        },
+        "oa_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "onwer_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "remaining_quota": {
+          "type": "integer"
+        },
+        "shop_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "status": {
+          "$ref": "#/definitions/blStatus"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "njEntityType": {
+      "type": "string",
+      "enum": [
+        "order",
+        "fulfillment",
+        "product",
+        "variant",
+        "customer",
+        "inventory_level",
+        "customer_address",
+        "customer_group",
+        "customer_group_relationship",
+        "product_collection",
+        "product_collection_relationship",
+        "shipnow_fulfillment"
+      ]
+    },
+    "nqMessageType": {
+      "type": "string",
+      "enum": ["unknown", "template", "journey", "uid"]
+    },
+    "ojFeeType": {
+      "type": "string",
+      "enum": ["other", "shipping", "tax"]
+    },
+    "ozDurationFilter": {
+      "type": "object",
+      "properties": {
+        "comparison": {
+          "$ref": "#/definitions/kjDurationFilter"
+        },
+        "value": {
+          "type": "integer"
+        }
+      }
+    },
+    "pkShippingType": {
+      "type": "string",
+      "enum": ["none", "manual", "shipment", "shipnow"]
+    },
+    "pwGender": {
+      "type": "string",
+      "enum": ["unknown", "male", "female", "other"]
+    },
+    "qdOrderAddress": {
+      "type": "object",
+      "properties": {
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "coordinates": {
+          "$ref": "#/definitions/baCoordinates"
+        },
+        "country": {
+          "type": "string"
+        },
+        "district": {
+          "type": "string"
+        },
+        "district_code": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "exported_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "province_code": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string"
+        },
+        "ward_code": {
+          "type": "string"
+        },
+        "zip": {
+          "type": "string"
+        }
+      }
+    },
+    "qdOrderFeeLine": {
+      "type": "object",
+      "required": ["name", "amount"],
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "code": {
+          "type": "string"
+        },
+        "desc": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/definitions/ojFeeType"
+        }
+      }
+    },
+    "rdInventoryPolicy": {
+      "type": "string",
+      "enum": ["unknown", "obey", "ignore"]
+    },
+    "rtAutoInventoryVoucher": {
+      "type": "string",
+      "enum": ["unknown", "create", "confirm"]
+    },
+    "sfState": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "default",
+        "created",
+        "confirmed",
+        "processing",
+        "picking",
+        "holding",
+        "returning",
+        "returned",
+        "delivering",
+        "delivered",
+        "cancelled",
+        "undeliverable"
+      ]
+    },
+    "sqReasonCode": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "product_service_consulting",
+        "order_appointment_confirmation",
+        "delivery_notification",
+        "flight_announcement",
+        "update_order"
+      ]
+    },
+    "tcMobileNetwork": {
+      "type": "string",
+      "enum": ["unknown", "mobifone", "vinaphone", "viettel", "other"]
+    },
+    "ueTemplateStatus": {
+      "type": "string",
+      "enum": ["unknown", "PENDING_REVIEW", "DISABLE", "ENABLE", "REJECT"]
+    },
+    "ukTemplateQuality": {
+      "type": "string",
+      "enum": ["unknown", "UNDEFINED", "LOW", "MEDIUM", "HIGH"]
+    },
+    "uqTemplateType": {
+      "type": "string",
+      "enum": ["unknown", "text", "otp", "table", "rating"]
+    },
+    "usTemplateTag": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "OTP",
+        "IN_TRANSACTION",
+        "POST_TRANSACTION",
+        "ACCOUNT_UPDATE",
+        "GENERAL_UPDATE",
+        "FOLLOW_UP"
+      ]
+    },
+    "yiPaymentMethod": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "cod",
+        "bank",
+        "other",
+        "vtpay",
+        "momo",
+        "bankdeposit",
+        "manual",
+        "balance"
+      ]
+    }
+  },
+  "tags": [
+    {
+      "name": "Connection"
+    },
+    {
+      "name": "Customer"
+    },
+    {
+      "name": "CustomerAddress"
+    },
+    {
+      "name": "CustomerGroup"
+    },
+    {
+      "name": "CustomerGroupRelationship"
+    },
+    {
+      "name": "CMCtelecom"
+    },
+    {
+      "name": "Fulfillment"
+    },
+    {
+      "name": "History"
+    },
+    {
+      "name": "Internal"
+    },
+    {
+      "name": "Inventory"
+    },
+    {
+      "name": "Misc"
+    },
+    {
+      "name": "Order"
+    },
+    {
+      "name": "Product"
+    },
+    {
+      "name": "ProductCollection"
+    },
+    {
+      "name": "ProductCollectionRelationship"
+    },
+    {
+      "name": "Shipping"
+    },
+    {
+      "name": "Shop"
+    },
+    {
+      "name": "Variant"
+    },
+    {
+      "name": "Webhook"
+    },
+    {
+      "name": "Zalo"
+    }
+  ]
+}

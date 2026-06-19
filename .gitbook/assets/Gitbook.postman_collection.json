@@ -1,0 +1,192 @@
+{
+	"info": {
+		"_postman_id": "37d1ce59-c17b-4dd0-9309-7098a73d2ae5",
+		"name": "Gitbook",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "11863603"
+	},
+	"item": [
+		{
+			"name": "GetPartnerTenantList",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"filter\": {\n    \"name\": \"string\",\n    \"owner_id\": \"string\"\n  },\n  \"paging\": {\n    \"after\": \"string\",\n    \"before\": \"string\",\n    \"limit\": 0,\n    \"sort\": \"string\"\n  }\n}"
+				},
+				"url": "BASE_URL.Etelecom/GetPartnerTenantList"
+			},
+			"response": []
+		},
+		{
+			"name": "PartnerAddHotline",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"description\": \"string\",\n  \"hotline\": \"string\",\n  \"is_free_charge\": true,\n  \"name\": \"string\",\n  \"network\": \"unknown\",\n  \"owner_id\": \"string\"\n}"
+				},
+				"url": "BASE_URL.Etelecom/PartnerAddHotline"
+			},
+			"response": []
+		},
+		{
+			"name": "GetPartnerHotlineList",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"paging\": {\n    \"after\": \"string\",\n    \"before\": \"string\",\n    \"limit\": 0,\n    \"sort\": \"string\"\n  }\n}"
+				},
+				"url": "BASE_URL.Etelecom/GetPartnerHotlineList"
+			},
+			"response": []
+		},
+		{
+			"name": "PartnerActivateTenant",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"connection_id\": \"string\",\n  \"hotline_id\": \"string\",\n  \"owner_id\": \"string\",\n  \"tenant_id\": \"string\"\n}"
+				},
+				"url": "BASE_URL.Etelecom/PartnerActivateTenant"
+			},
+			"response": []
+		},
+		{
+			"name": "PartnerAddHotlineToTenant",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"hotline_id\": \"string\",\n  \"tenant_id\": \"string\"\n}"
+				},
+				"url": "BASE_URL.Etelecom/PartnerAddHotlineToTenant"
+			},
+			"response": []
+		},
+		{
+			"name": "PartnerRemoveHotlineFromTenant",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"hotline_id\": \"string\",\n  \"owner_id\": \"string\"\n}"
+				},
+				"url": "BASE_URL.Etelecom/PartnerRemoveHotlineFromTenant"
+			},
+			"response": []
+		},
+		{
+			"name": "PartnerRemoveHotline",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer $API_KEY"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"id\": \"string\"\n}"
+				},
+				"url": "BASE_URL.Etelecom/PartnerRemoveHotline"
+			},
+			"response": []
+		}
+	]
+}
